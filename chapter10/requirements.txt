@@ -233,7 +233,7 @@ langchain-core==0.3.0
 langchain-openai==0.2.0
 langcodes==3.4.1
 langgraph==0.2.22
-langgraph-checkpoint==1.0.12
+langgraph-checkpoint==4.0.0
 langsmith==0.1.134
 language_data==1.2.0
 launchpadlib==1.10.16
