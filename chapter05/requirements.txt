@@ -333,7 +333,7 @@ opt-einsum==3.3.0
 optax==0.2.2
 optree==0.12.1
 orbax-checkpoint==0.6.3
-orjson==3.10.7
+orjson==3.11.6
 osqp==0.6.7.post0
 overrides==7.7.0
 packaging==24.1
