@@ -389,7 +389,7 @@ pynvjitlink-cu12==0.4.0
 pyogrio==0.10.0
 Pyomo==6.8.2
 PyOpenGL==3.1.7
-pyOpenSSL==24.2.1
+pyOpenSSL==26.0.0
 pyparsing==3.2.0
 pyperclip==1.9.0
 pyproj==3.7.0
