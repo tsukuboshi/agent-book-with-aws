@@ -230,7 +230,7 @@ keras==3.4.1
 keyring==23.5.0
 kiwisolver==1.4.7
 langchain==0.3.0
-langchain-core==0.3.10
+langchain-core==1.2.22
 langchain-openai==0.2.0
 langchain-text-splitters==0.3.0
 langcodes==3.4.1
