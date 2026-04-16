@@ -232,7 +232,7 @@ kiwisolver==1.4.7
 langchain==0.3.0
 langchain-core==0.3.10
 langchain-openai==0.2.0
-langchain-text-splitters==0.3.0
+langchain-text-splitters==1.1.2
 langcodes==3.4.1
 langgraph==0.2.22
 langgraph-checkpoint==1.0.11
