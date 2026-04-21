@@ -279,7 +279,7 @@ narwhals==1.18.4
 natsort==8.4.0
 nbclassic==1.1.0
 nbclient==0.10.1
-nbconvert==7.16.4
+nbconvert==7.17.1
 nbformat==5.10.4
 ndindex==1.9.2
 nest-asyncio==1.6.0
