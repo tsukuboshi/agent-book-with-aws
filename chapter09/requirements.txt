@@ -261,7 +261,7 @@ mdit-py-plugins==0.4.2
 mdurl==0.1.2
 miniKanren==1.0.3
 missingno==0.5.2
-mistune==0.8.4
+mistune==3.2.1
 mizani==0.11.4
 mkl==2024.2.2
 ml-dtypes==0.4.1
