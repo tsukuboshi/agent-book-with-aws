@@ -258,7 +258,7 @@ langchain-experimental==0.3.0
 langchain-openai==0.2.0
 langchain-text-splitters==0.3.0
 langcodes==3.4.0
-langsmith==0.1.121
+langsmith==0.8.0
 language_data==1.2.0
 launchpadlib==1.10.16
 lazr.restfulclient==0.14.4
