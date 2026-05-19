@@ -180,7 +180,7 @@ huggingface-hub==0.24.7
 humanize==4.10.0
 hyperopt==0.2.7
 ibis-framework==9.2.0
-idna==3.10
+idna==3.15
 imageio==2.35.1
 imageio-ffmpeg==0.5.1
 imagesize==1.4.1
