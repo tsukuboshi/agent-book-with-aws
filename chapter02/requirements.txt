@@ -285,7 +285,7 @@ ndindex==1.9.2
 nest-asyncio==1.6.0
 networkx==3.4.2
 nibabel==5.3.2
-nltk==3.9.1
+nltk==3.9.4
 notebook==6.5.5
 notebook_shim==0.2.4
 numba==0.60.0
